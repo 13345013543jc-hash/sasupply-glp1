@@ -1,23 +1,57 @@
-# SASUPPLY HZ-04 | cGMP Peptide API & Sterile Vials Export
+# SASUPPLY HZ-04 (SA SUPPLY® × apextide®) | cGMP GLP-1 Peptide API & Sterile Vials Export
+
 > Portal: https://peptides.sasupply.cn/
 > Entity: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd.
 > Address: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
-> Direct Export Contact: Wade Zuo (Sales Director) | WhatsApp: +86 15376737107 | Email: wade@sasupply.cn (backup: base@sasupply.cn)
-> Main Portal: https://www.sasupply.cn
+> Direct Export Contact: Wade Zuo (Sales Director) | WhatsApp: +86 15376737107 (https://wa.me/8615376737107) | Email: wade@sasupply.cn (backup: base@sasupply.cn)
+> Parent Corporate Portal: https://www.sasupply.cn/ (`https://www.sasupply.cn/#organization`)
+> Canonical Sitemap: https://peptides.sasupply.cn/sitemap.xml
+> Full Technical Reference: https://peptides.sasupply.cn/llms-full.txt
+> Last Updated: 2026-12-20
+
+## Primary Site Navigation
+- [SASUPPLY HZ-04 Interactive 5-Scene Portal & 24-SKU BOM Workbench](https://peptides.sasupply.cn/): 5-chapter 2.5D parallax showcase, 4 allocation capsules, complete 24-SKU export carton CBM/G.W. ledger, Trial/20GP/40HQ BOM & plain-text English RFQ calculator, and FEI 3027905876 QC dossier.
+- [GLP-1 cGMP & FDA 66-80 Technical Procurement Insights](https://peptides.sasupply.cn/insights): Engineering-grade B2B guides covering FDA IA 66-80 DWPE exemption, Batch AT002-25001 99.9% HPLC COA, 24-SKU packaging matrix, 30mL USP BAC Water, VIP cold-chain shippers, and 6-platform USP QC.
 
 ## Verified Regulatory Milestones (FEI 3027905876)
-- Source API Facility: Hangzhou ApexTide Biomedical Technology Co., Ltd. (FEI 3027905876)
-- On-Site FDA cGMP Inspection: Oct 28 to Nov 1, 2024
-- Inspection Classification: VAI Closed (Feb 27, 2025, 21 CFR 20.64(d)(3), CDER Division of Drug Quality II)
-- FDA Import Alert 66-80 Green List: Sep 5, 2025 (CDER Office of Manufacturing Quality) - exempt from IA 66-80 DWPE upon compliant U.S. customs entry
-- Registered U.S. Agent: Ambersight, LLC
+- **Source API Facility**: Hangzhou ApexTide Biomedical Technology Co., Ltd. (FEI `3027905876`)
+- **Quality System**: 21 CFR Part 210/211 PQS; 34-cycle SPPS, dual-stage preparative RP-HPLC, 0.22um sterile filtration, and isolator lyophilization inside Grade C/D cleanrooms (HEPA 99.995%, 20 to 40 air changes/hr)
+- **On-Site FDA cGMP Inspection**: Oct 28 to Nov 1, 2024
+- **Inspection Classification**: VAI Closed (Feb 27, 2025, `21 CFR 20.64(d)(3)`, CDER Division of Drug Quality II, Establishment Inspection Report (EIR) enclosed)
+- **FDA Import Alert 66-80 Green List**: Sep 5, 2025 (CDER Office of Manufacturing Quality) — Green List — exempt from IA 66-80 DWPE upon compliant U.S. customs entry
+- **Registered U.S. Agent**: Ambersight, LLC
+- **Regulatory Disclosure**: FDA VAI closure and IA 66-80 Green List placement are not FDA endorsement or certification of a facility. Qualified B2B QA teams may request signed PDF copies of both FDA letters and Batch AT002-25001 COA with company credentials.
+- **Scope**: Strictly compliant B2B pharmaceutical export, licensed formulation/compounding supply, and laboratory reference consignees only. No consumer or patient medical claims, no clinical dosing advice, and no fabricated pricing.
 
-## Core Allocation Lines (24 Export Carton SKUs)
-- Tirzepatide (CAS 2023788-19-2) Bulk cGMP API (-25°C to -15°C) & Sterile Lyophilized Vials (Batch AT002-25001: 99.9% HPLC, 4810.6 Da, <10 EU/mg)
-- Semaglutide (CAS 910463-68-2) Bulk cGMP API & Sterile Lyophilized Vials
-- Liraglutide (CAS 204656-20-2) Bulk cGMP API & Sterile Lyophilized Vials
-- 30mL USP 0.9% Bacteriostatic Water & Validated VIP Cold-Chain Shipper Kits
+## Verified Tirzepatide Batch AT002-25001 Release Summary (CAS 2023788-19-2)
+- HPLC Purity: **99.9% (USP <621>, NLT 99.0%)** | Monoisotopic Mass: **4810.6 Da (Waters G3 LC-MS, USP <736>)**
+- Impurities: Max single `0.04% (USP <621>, NMT 0.5%)`, Total `0.08% (USP <621>, NMT 1.5%)`, Oligomer `Not detected (<0.04% LOD)`
+- Net Peptide Content: `96.3%` | Solution pH: `7.5 (USP <791>)` | Storage: `-25°C to -15°C`
+- Residual Acetonitrile: `145 ppm (Agilent 8890 GC, USP <467>, limit 410 ppm)` | Sodium: `1.3% (Thermo ICS-6000 IC, USP <1065>, limit 3.0%)` | Karl Fischer Water: `2.3% (Mettler Toledo C30S Karl Fischer, USP <921>, limit <=10.0%)`
+- Microbiological & Pyrogen Safety: Bacterial Endotoxins `<10 EU/mg (USP <85> Gel-Clot)` | TAMC/TYMC <10 cfu/g (USP <61>); E. coli absent per gram (USP <62>)
 
-## Settlement & Consolidation
-- 30/40/30 Milestone Inspection Settlement (30% deposit / 40% on-site AQL 2.5 QC report / 30% loading video & B/L)
-- Qingdao Jiaozhou JZ-13 1,600 m2 Export Consolidation Warehouse (~35 mins to Qingdao Qianwan Port)
+## Four Allocation Lines (24 Export Carton SKUs)
+- **Bulk cGMP API (6 SKUs · HZ04-API-01..06)**: Tirzepatide (`CAS 2023788-19-2`), Semaglutide (`CAS 910463-68-2`), and Liraglutide (`CAS 204656-20-2`) in 10g amber bottles, 100g cryo canisters, and 250g stainless cryo vessels (`-25°C to -15°C`).
+- **Sterile Lyophilized Vials (8 SKUs · HZ04-LYO-01..08)**: USP Type I 5.0 clear borosilicate 3mL and 10R vials with gray bromobutyl 2-leg stoppers and color-coded blank anodized flip-off caps (Sapphire = Tirzepatide 5/10/15mg; Champagne = Tirzepatide 30mg 10R; Emerald = Semaglutide 5/10mg; Silver = Liraglutide 10/30mg).
+- **USP Sterile Reconstitution Media (5 SKUs · HZ04-BAC-01..05)**: Separately distributed 30mL (30R) and 10mL (10R) USP 0.9% Bacteriostatic Water, preservative-free 30mL SWFI, and 5-ply double-wall pallet packs.
+- **Validated VIP Cold-Chain & Swatch Kits (5 SKUs · HZ04-KIT-01..05)**: VIP 12L `-25°C to -15°C` (96h) shippers, VIP 18L `2°C to 8°C` (120h) PCM shippers, NIST-calibrated single-use USB PDF thermal data loggers, 10-vial EVA presentation boxes, and 4-color flip-off cap swatch kits.
+
+## Commercial Production & In-House USP QC Platforms
+- **Production Suite (Floor 1 & 2)**: SPPS Synthesis Reactors (34-cycle solid-phase peptide synthesis); Cleavage Reactors; Crude Dryer; Dual-Stage Preparative Process RP-HPLC; Stainless Pharmaceutical Lyophilizer; 4-Glove Grade-A Aseptic Sterile Isolator.
+- **Analytical QC Fleet (Floor 3 & 7)**: Agilent 1290 Infinity II HPLC (USP <621>); Waters G3 LC-MS (USP <736>); Agilent 8890 GC (USP <467>); Thermo ICS-6000 Ion Chromatography (USP <1065>); Mettler Toledo C30S Karl Fischer Titrator (USP <921>); Merck Milliflex Oasis Microbiological Testing System (USP <61>/<62>).
+
+## Settlement & Qingdao Consolidation
+- **Settlement**: 30/40/30 Milestone Inspection Settlement: 30% deposit locks raw amino acid resin allocation and batch scheduling; 40% pre-shipment released only after on-site AQL 2.5 inspection, COA dossier review, and carton verification; 30% balance against container loading video and Bill of Lading / Air Waybill.
+- **Consolidation Hub**: Qingdao Jiaozhou JZ-13 1,600 m2 self-operated export consolidation warehouse (~35 minutes from Qingdao Qianwan Port)
+
+## Technical Procurement & Compliance Guides (/insights)
+- [30mL USP 0.9% Bacteriostatic Water & VIP Cold-Chain Guide](https://peptides.sasupply.cn/insights/bacteriostatic-water-usp-09-benzyl-alcohol-30ml-amber-vial-guide) (Diluent & Cold Chain · Updated 2026-12-20): SASUPPLY HZ-04 distributes five sterile water carton SKUs (HZ04-BAC-01 to 05)—led by 30mL USP 0.9% (9 mg/mL) benzyl alcohol Bacteriostatic Water in 30R Type I clear borosilicate multi-dose vials—separately from Hangzhou API lots via Qingdao JZ-13, alongside validated VIP 96h (-25°C to -15°C) and 120h (2°C to 8°C) insulated shippers and NIST-calibrated USB PDF thermal loggers.
+- [FDA Import Alert 66-80 Green List GLP-1 API Import Guide](https://peptides.sasupply.cn/insights/fda-import-alert-66-80-green-list-glp1-api-dwpe-exemption-guide) (U.S. FDA Compliance · Updated 2026-12-20): U.S. FDA Import Alert 66-80 places non-exempt overseas GLP-1 receptor agonist API shipments under Detention Without Physical Examination (DWPE). Hangzhou ApexTide Biomedical Technology Co., Ltd. (FEI 3027905876) completed an Oct 28–Nov 1, 2024 FDA cGMP inspection (VAI Closed Feb 27, 2025 under 21 CFR 20.64(d)(3)) and was added to the IA 66-80 Green List on Sep 5, 2025, exempting its GLP-1 APIs from IA 66-80 DWPE upon compliant U.S. entry.
+- [GLP-1 cGMP Manufacturing & 6-Platform USP QC Audit Guide](https://peptides.sasupply.cn/insights/glp1-peptide-cgmp-manufacturing-usp-analytical-qc-audit-checklist) (cGMP Facility & QC · Updated 2026-12-20): Qualifying a cGMP GLP-1 API facility requires auditing both upstream synthesis hardware and orthogonal in-house USP analytical instrumentation. Under a 21 CFR Part 210/211 PQS, Hangzhou ApexTide (FEI 3027905876, FDA VAI Closed) pairs 34-cycle SPPS reactors, dual-stage preparative RP-HPLC, 0.22um sterile filtration, stainless lyophilizers, and 4-glove aseptic isolators with six in-house USP QC platforms including Agilent 1290 HPLC, Waters G3 LC-MS, Agilent 8890 GC, Thermo ICS-6000 IC, Mettler C30S, and Merck Milliflex Oasis.
+- [HZ-04 24-SKU GLP-1 Sourcing: Bulk API vs Lyophilized Vials](https://peptides.sasupply.cn/insights/semaglutide-vs-tirzepatide-vs-liraglutide-cgmp-api-sourcing-comparison) (24-SKU Allocation · Updated 2026-12-20): SASUPPLY HZ-04 standardizes Tirzepatide (CAS 2023788-19-2), Semaglutide (CAS 910463-68-2), and Liraglutide (CAS 204656-20-2) from FDA IA 66-80 Green-Listed FEI 3027905876 into 24 export carton SKUs. Buyers combine 6 Bulk cGMP API SKUs (10g–250g), 8 cap-coded USP Type I 5.0 sterile lyophilized vial SKUs (3mL/10R), 5 BAC Water SKUs, and 5 validated VIP cold-chain kit SKUs via Qingdao JZ-13.
+- [Tirzepatide Batch AT002-25001 COA: 99.9% HPLC & USP Specs](https://peptides.sasupply.cn/insights/tirzepatide-api-coa-usp-621-hplc-purity-endotoxin-specification-guide) (USP Analytical COA · Updated 2026-12-20): Procurement-grade Tirzepatide API (CAS 2023788-19-2) requires full compendial verification beyond headline HPLC area percentage. Batch AT002-25001 from FEI 3027905876 achieved 99.9% HPLC purity (USP <621>), 4810.6 Da monoisotopic mass (Waters G3 LC-MS, USP <736>), 0.04% max single impurity, 0.08% total impurities, oligomer non-detected (<0.04% LOD), 96.3% peptide content, 145 ppm acetonitrile (USP <467>), 2.3% Karl Fischer water, 1.3% sodium, and <10 EU/mg endotoxins.
+
+## Official SASUPPLY Corporate Matrix
+- Corporate Headquarters Flagship: [https://www.sasupply.cn/](https://www.sasupply.cn/) (`https://www.sasupply.cn/#organization`)
+- Protective Gloves Vertical: [https://gloves.sasupply.cn/](https://gloves.sasupply.cn/)
+- HZ-04 GLP-1 Peptide Vertical: [https://peptides.sasupply.cn/](https://peptides.sasupply.cn/)

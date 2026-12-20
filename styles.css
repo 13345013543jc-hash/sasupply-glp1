@@ -119,6 +119,12 @@ html.dialog-locked, body.dialog-locked {
   border-color: var(--accent-deep);
 }
 
+.chrome-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
 /* RIGHT CHAPTER PROGRESS DOTS */
 .chapter-dots {
   position: fixed;
@@ -937,6 +943,85 @@ dialog.workbench-dialog::backdrop {
 .entity-card p { margin: 0; font-size: 13px; line-height: 1.55; color: var(--ink-soft); }
 .inline-dlg-link { color: var(--accent); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
 
+/* QC DIALOG FAQ & INSIGHTS LINKS (ZERO IMPACT ON 680VH STAGE) */
+.qc-faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.qc-faq-item {
+  background: var(--surface-card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+
+.qc-faq-item summary {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.qc-faq-item summary::-webkit-details-marker { display: none; }
+.qc-faq-item summary::after {
+  content: "+";
+  font-family: var(--font-mono);
+  font-size: 15px;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+.qc-faq-item[open] summary::after { content: "−"; }
+
+.qc-faq-item p {
+  margin: 10px 0 0;
+  font-size: 12.8px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+.qc-insights-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.qc-insights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.qc-insight-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  background: var(--surface-card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px 16px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.qc-insight-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.qc-insight-card strong { font-size: 13.5px; line-height: 1.38; color: var(--ink); }
+.qc-insight-card span { font-size: 11.5px; font-weight: 700; color: var(--accent); }
+
 /* MOBILE PORTRAIT ADAPTATION */
 @media (max-width: 768px) {
   .top-chrome {
@@ -1029,7 +1114,7 @@ dialog.workbench-dialog::backdrop {
   .beat-pocket h2 { font-size: 24px; margin-bottom: 8px; }
   .beat-pocket p { font-size: 14px; line-height: 1.52; }
 
-  .capsule-grid, .macro-grid, .qc-grid, .entity-grid, .bom-split {
+  .capsule-grid, .macro-grid, .qc-grid, .entity-grid, .bom-split, .qc-faq-grid, .qc-insights-grid {
     grid-template-columns: 1fr;
   }
 

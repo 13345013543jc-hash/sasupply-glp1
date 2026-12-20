@@ -1,0 +1,117 @@
+{
+  "slug": "bacteriostatic-water-usp-09-benzyl-alcohol-30ml-amber-vial-guide",
+  "category": "Diluent & Cold Chain",
+  "publishedAt": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "readTimeMinutes": 5,
+  "seoTitle": "30mL USP 0.9% Bacteriostatic Water & VIP Cold-Chain Guide",
+  "metaDescription": "B2B procurement specs for 30mL/10mL USP 0.9% Bacteriostatic Water (30R/10R Type I vials), preservative-free SWFI, VIP 96h/120h shippers, and NIST USB loggers.",
+  "headline": "30mL USP 0.9% Bacteriostatic Water (30R Type I) & Validated VIP Cold-Chain Shippers: B2B Export Guide",
+  "keywords": [
+    "30mL USP 0.9% Bacteriostatic Water",
+    "HZ04-BAC-01 30R Type I borosilicate vial",
+    "VIP -25C to -15C 96h cold-chain shipper",
+    "VIP 2C to 8C 120h PCM shipper",
+    "NIST calibrated USB PDF thermal data logger",
+    "Qingdao JZ-13 BAC water consolidation"
+  ],
+  "relatedSkus": ["HZ04-BAC-01", "HZ04-BAC-02", "HZ04-BAC-03", "HZ04-BAC-04", "HZ04-BAC-05", "HZ04-KIT-01", "HZ04-KIT-02", "HZ04-KIT-03"],
+  "directAnswer": "SASUPPLY HZ-04 distributes five sterile water carton SKUs (HZ04-BAC-01 to 05)—led by 30mL USP 0.9% (9 mg/mL) benzyl alcohol Bacteriostatic Water in 30R Type I clear borosilicate multi-dose vials—separately from Hangzhou API lots via Qingdao JZ-13, alongside validated VIP 96h (-25°C to -15°C) and 120h (2°C to 8°C) insulated shippers and NIST-calibrated USB PDF thermal loggers.",
+  "comparisonTable": {
+    "caption": "HZ-04 Sterile Diluent (HZ04-BAC) & Validated VIP Cold-Chain Kit (HZ04-KIT) Export Specification Matrix",
+    "headers": [
+      "SKU Code",
+      "Specification & Container Closure",
+      "Pack / Carton",
+      "Carton Dim / CBM / G.W."
+    ],
+    "rows": [
+      [
+        "HZ04-BAC-01 / BAC-02",
+        "30mL USP 0.9% Bacteriostatic Water (30R Clear Type I · Self-Sealing Stopper)",
+        "100 or 150 vials/ctn",
+        "0.031 CBM (7.6 kg) / 0.041 CBM (11.2 kg)"
+      ],
+      [
+        "HZ04-BAC-03 / BAC-04",
+        "10mL 0.9% BAC Water (10R Type I) & 30mL Preservative-Free SWFI (Type I)",
+        "240 or 100 vials/ctn",
+        "0.025 CBM (6.4 kg) / 0.031 CBM (7.6 kg)"
+      ],
+      [
+        "HZ04-BAC-05",
+        "30mL BAC Water Export Pallet Pack (5-Ply Kraft Double Wall Carton)",
+        "200 vials/ctn",
+        "50x38x28 cm · 0.053 CBM · 14.8 kg"
+      ],
+      [
+        "HZ04-KIT-01",
+        "VIP -25°C to -15°C 12L Validated Shipper (96h Hold + Gel Bricks)",
+        "4 shippers/ctn",
+        "58x44x42 cm · 0.107 CBM · 13.6 kg"
+      ],
+      [
+        "HZ04-KIT-02 / KIT-03",
+        "VIP 2°C to 8°C 18L Shipper (120h + PCM) & NIST Single-Use USB PDF Logger",
+        "2 shippers / 100 loggers",
+        "0.132 CBM (16.4 kg) / 0.020 CBM (4.2 kg)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Compendial Diluent Options: 30R/10R 0.9% BAC Water vs. Preservative-Free SWFI",
+      "paragraphs": [
+        "Reconstitution media must match the container-closure standards of the lyophilized peptide vials they accompany. SASUPPLY HZ-04 supplies sterile water for injection preserved with 0.9% (9 mg/mL) benzyl alcohol in 30R clear USP Type I borosilicate multi-dose vials (HZ04-BAC-01 standard 100-vial carton, HZ04-BAC-02 25-vial inner shrink 150-vial carton, and HZ04-BAC-05 5-ply double-wall 200-vial export pallet carton), as well as 10mL 10R vials (HZ04-BAC-03, 240 vials/ctn).",
+        "For single-entry or preservative-sensitive analytical workflows, HZ04-BAC-04 supplies 30mL preservative-free Sterile Water for Injection in identical USP Type I borosilicate vials with self-sealing bromobutyl stoppers. All diluent cartons are distributed separately from Hangzhou API production lots and staged at Qingdao JZ-13."
+      ],
+      "bullets": [
+        "USP Type I clear borosilicate glass minimizes alkali leaching and enables instant visual inspection for particulate clarity (USP <788>).",
+        "Self-sealing gray bromobutyl stoppers and aluminum crimp seals preserve container-closure integrity across multi-leg air and sea transit.",
+        "5-ply double-wall kraft export cartons (HZ04-BAC-05) are engineered for ISPM-15 palletized 20GP/40HQ consolidation."
+      ]
+    },
+    {
+      "heading": "Validated VIP Insulated Shippers (96h Frozen & 120h Refrigerated) + NIST Loggers",
+      "paragraphs": [
+        "Maintaining unbroken thermal governance from China to North American or European receiving docks requires engineered vacuum-insulated panels (VIP) rather than standard expanded polystyrene boxes. HZ04-KIT-01 delivers a 12L VIP shipper qualified for 96-hour hold at -25°C to -15°C using phase-matched gel bricks—ideal for Tirzepatide and Semaglutide bulk API canisters.",
+        "For refrigerated 2°C to 8°C distribution, HZ04-KIT-02 offers an 18L VIP shipper rated for 120-hour hold with phase-change material (PCM) packs. Every cold-chain lot can be paired with HZ04-KIT-03—a NIST-calibrated single-use USB thermal logger that automatically generates an uneditable PDF temperature report upon arrival."
+      ],
+      "bullets": [
+        "HZ04-KIT-01: 12L VIP shipper, -25°C to -15°C, 96-hour validated hold (4 shippers/ctn, 0.107 CBM).",
+        "HZ04-KIT-02: 18L VIP shipper, 2°C to 8°C, 120-hour validated hold (2 shippers/ctn, 0.132 CBM).",
+        "HZ04-KIT-03: NIST-calibrated USB PDF logger (100 loggers/ctn, 0.020 CBM) eliminates receiver software setup."
+      ]
+    },
+    {
+      "heading": "Preventing Freeze-Fracture During Multi-SKU Consolidation at Qingdao JZ-13",
+      "paragraphs": [
+        "A frequent operational failure in consolidated peptide freight occurs when aqueous 30mL glass vials are packed inside the same sub-zero compartment as -25°C to -15°C bulk API canisters, causing water expansion and cracked borosilicate walls. At SASUPPLY's 1,600 m2 Qingdao Jiaozhou JZ-13 hub, aqueous BAC Water cartons are strictly segregated from frozen VIP shippers into ambient or controlled 2°C to 8°C zones.",
+        "All consolidated shipments undergo on-site AQL 2.5 pre-shipment carton inspection, COA dossier cross-check, and full container loading video capture under 30/40/30 milestone settlement before leaving Qingdao."
+      ],
+      "bullets": [
+        "Thermal segregation at JZ-13 protects Type I aqueous vials from sub-zero freeze breakage.",
+        "Consolidated shipments travel under unified export documentation coordinated by Sales Director Wade Zuo (+86 15376737107 · wade@sasupply.cn).",
+        "Strictly limited to compliant B2B pharmaceutical, formulation, and laboratory consignees."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why is 30mL USP 0.9% Bacteriostatic Water distributed separately from Hangzhou API production?",
+      "answer": "Hangzhou ApexTide (FEI 3027905876) specializes in cGMP GLP-1 peptide synthesis and sterile lyophilization, whereas aqueous 30mL USP 0.9% Bacteriostatic Water and SWFI cartons are sourced separately and consolidated with thermally isolated packaging at SASUPPLY's Qingdao JZ-13 hub."
+    },
+    {
+      "question": "What is the difference between HZ04-BAC-01 and HZ04-BAC-04?",
+      "answer": "HZ04-BAC-01 contains 30mL sterile water preserved with 0.9% (9 mg/mL) benzyl alcohol in 30R clear Type I multi-dose vials, while HZ04-BAC-04 is 30mL preservative-free Sterile Water for Injection in Type I vials."
+    },
+    {
+      "question": "How long do HZ04-KIT-01 and HZ04-KIT-02 VIP shippers maintain target temperature?",
+      "answer": "HZ04-KIT-01 (12L VIP with gel bricks) maintains -25°C to -15°C for up to 96 hours, and HZ04-KIT-02 (18L VIP with PCM packs) maintains 2°C to 8°C for up to 120 hours."
+    },
+    {
+      "question": "Do the USB thermal loggers require proprietary receiver software?",
+      "answer": "No. HZ04-KIT-03 is a NIST-calibrated single-use USB PDF thermal data logger that plugs directly into any computer USB port at receiving to output a ready-to-archive PDF temperature curve."
+    }
+  ]
+}

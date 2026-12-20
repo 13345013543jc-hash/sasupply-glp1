@@ -1,0 +1,129 @@
+{
+  "slug": "tirzepatide-api-coa-usp-621-hplc-purity-endotoxin-specification-guide",
+  "category": "USP Analytical COA",
+  "publishedAt": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "readTimeMinutes": 7,
+  "seoTitle": "Tirzepatide Batch AT002-25001 COA: 99.9% HPLC & USP Specs",
+  "metaDescription": "Technical audit of Tirzepatide (CAS 2023788-19-2) Batch AT002-25001 COA: 99.9% HPLC USP <621>, 4810.6 Da LC-MS, 145 ppm ACN, 2.3% K.F., <10 EU/mg.",
+  "headline": "Tirzepatide Batch AT002-25001 Certificate of Analysis: 99.9% HPLC, 4810.6 Da Mass & Endotoxin Audit Guide",
+  "keywords": [
+    "Tirzepatide Batch AT002-25001 COA",
+    "CAS 2023788-19-2",
+    "USP 621 HPLC purity 99.9%",
+    "4810.6 Da Waters G3 LC-MS",
+    "USP 467 acetonitrile 145 ppm",
+    "Tirzepatide endotoxins USP 85"
+  ],
+  "relatedSkus": ["HZ04-API-01", "HZ04-API-02", "HZ04-LYO-01", "HZ04-LYO-02", "HZ04-LYO-03", "HZ04-LYO-04"],
+  "directAnswer": "Procurement-grade Tirzepatide API (CAS 2023788-19-2) requires full compendial verification beyond headline HPLC area percentage. Batch AT002-25001 from FEI 3027905876 achieved 99.9% HPLC purity (USP <621>), 4810.6 Da monoisotopic mass (Waters G3 LC-MS, USP <736>), 0.04% max single impurity, 0.08% total impurities, oligomer non-detected (<0.04% LOD), 96.3% peptide content, 145 ppm acetonitrile (USP <467>), 2.3% Karl Fischer water, 1.3% sodium, and <10 EU/mg endotoxins.",
+  "comparisonTable": {
+    "caption": "Verified In-House Analytical Release Matrix — Tirzepatide Batch AT002-25001 (FEI 3027905876 · Storage -25°C to -15°C)",
+    "headers": [
+      "Quality Attribute",
+      "USP Chapter & Instrument",
+      "Compendial Limit",
+      "Batch AT002-25001 Result"
+    ],
+    "rows": [
+      [
+        "Chromatographic Purity",
+        "USP <621> · Agilent 1290 Infinity II HPLC",
+        "NLT 99.0%",
+        "99.9%"
+      ],
+      [
+        "Monoisotopic Mass ID",
+        "USP <736> · Waters G3 LC-MS",
+        "4810.5 ± 1.0 Da",
+        "4810.6 Da"
+      ],
+      [
+        "Single / Total Impurities & Oligomer",
+        "USP <621> · Agilent 1290 Infinity II HPLC",
+        "Single <=0.5% / Total <=1.5% / Oligomer <=0.5%",
+        "0.04% / 0.08% / ND (<0.04% LOD)"
+      ],
+      [
+        "Net Peptide Content & Solution pH",
+        "USP <1503> & USP <791>",
+        "pH 6.0–9.0",
+        "96.3% Peptide · pH 7.5"
+      ],
+      [
+        "Residual Acetonitrile",
+        "USP <467> · Agilent 8890 GC",
+        "NMT 410 ppm",
+        "145 ppm"
+      ],
+      [
+        "Karl Fischer Water & Sodium Counter-Ion",
+        "USP <921> Mettler C30S & USP <1065> Thermo ICS-6000 IC",
+        "Water <=10.0% / Sodium <=3.0%",
+        "2.3% Water · 1.3% Sodium"
+      ],
+      [
+        "Endotoxins & Bioburden",
+        "USP <85> Gel-Clot & USP <61>/<62> Merck Milliflex Oasis",
+        "<=10 EU/mg · TAMC/TYMC <100/<10 cfu/g",
+        "<10 EU/mg · <10 cfu/g · E. coli Absent/g"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Mass Balance Verification: Linking 99.9% HPLC Purity to 96.3% Peptide Content",
+      "paragraphs": [
+        "Experienced pharmaceutical QA reviewers inspect the complete mass balance on a peptide Certificate of Analysis rather than relying on an isolated HPLC purity claim. For Tirzepatide (CAS 2023788-19-2), intact peptide accounts for 99.9% of chromatographic peak area on Agilent 1290 Infinity II UHPLC (USP <621>), with maximum single impurity at 0.04%, total impurities at 0.08%, and covalent oligomers below the 0.04% limit of detection.",
+        "Because lyophilized peptide salts naturally retain tightly bound moisture and counter-ions, net peptide content measures 96.3%. Adding the verified 2.3% Karl Fischer water (Mettler Toledo C30S, USP <921>) and 1.3% sodium counter-ion (Thermo ICS-6000 IC, USP <1065>) yields 99.9% total accounted mass—confirming orthogonal analytical consistency across independent instruments."
+      ],
+      "bullets": [
+        "Waters G3 LC-MS confirms exact monoisotopic mass at 4810.6 Da per USP <736>.",
+        "Oligomer non-detection (<0.04% LOD) reflects controlled dual-stage preparative RP-HPLC polishing and lyophilizer shelf profiles.",
+        "Aqueous solution pH measures 7.5 (USP <791>), aligned with clean reconstitution stability."
+      ]
+    },
+    {
+      "heading": "Controlling Residual Acetonitrile, Endotoxins, and Microbial Bioburden",
+      "paragraphs": [
+        "Reversed-phase preparative chromatography relies on acetonitrile elution gradients, making USP <467> Class 2 solvent clearance a critical indicator of downstream drying discipline. Batch AT002-25001 measured 145 ppm residual acetonitrile on Agilent 8890 Gas Chromatography—less than 36% of the 410 ppm pharmacopeial ceiling.",
+        "Microbiological and pyrogen controls are equally decisive for compounding and laboratory reference buyers. In-house release testing verified <10 EU/mg bacterial endotoxins via USP <85> Gel-Clot method, alongside <10 cfu/g TAMC/TYMC (USP <61>) and absence of Escherichia coli per gram (USP <62>) using Merck Milliflex Oasis membrane filtration."
+      ],
+      "bullets": [
+        "0.22um sterile filtration and 4-glove Grade-A sterile isolator handling minimize bioburden prior to freeze-drying.",
+        "Cleanroom synthesis and purification operate inside Grade C/D environments with HEPA 99.995% filtration and 20 to 40 air changes/hr.",
+        "Every commercial lot ships with synchronized lot numbers across COA, commercial invoice, and thermal logger records."
+      ]
+    },
+    {
+      "heading": "Selecting HZ-04 Tirzepatide Carton SKUs & Validated -25°C to -15°C Transit",
+      "paragraphs": [
+        "SASUPPLY HZ-04 supplies Tirzepatide across six standardized export carton SKUs tailored to bulk formulation and vial distribution workflows. Bulk cGMP API options include HZ04-API-01 (10g amber bottle, 10 bottles/ctn, 0.021 CBM, 4.8 kg) and HZ04-API-02 (100g cryo canister Batch AT002 Spec, 4 canisters/ctn, 0.046 CBM, 9.2 kg), stored at -25°C to -15°C.",
+        "Sterile USP Type I 5.0 borosilicate lyophilized vials cover 5mg (HZ04-LYO-01), 10mg (HZ04-LYO-02), and 15mg (HZ04-LYO-03) in 3mL sapphire-cap vials (200 vials/ctn, 0.023 CBM) plus 30mg in 10R champagne-cap vials (HZ04-LYO-04, 160 vials/ctn, 0.032 CBM), shipped inside validated 12L VIP -25°C to -15°C shippers (HZ04-KIT-01, 96h hold) with NIST-calibrated USB PDF thermal loggers (HZ04-KIT-03)."
+      ],
+      "bullets": [
+        "Bulk API cartons: HZ04-API-01 (10g amber glass) & HZ04-API-02 (100g cryo canister).",
+        "Lyophilized vial cartons: HZ04-LYO-01/02/03 (5mg/10mg/15mg Sapphire Cap) & HZ04-LYO-04 (30mg Champagne Cap).",
+        "Configure exact carton CBM and gross weight directly in the BOM & RFQ workbench or email wade@sasupply.cn for signed Batch AT002-25001 COA PDFs."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does Tirzepatide Batch AT002-25001 show 99.9% HPLC purity alongside 96.3% peptide content?",
+      "answer": "HPLC purity (99.9%, USP <621>) quantifies intact Tirzepatide relative to peptide-related impurities, whereas net peptide content (96.3%) deducts non-peptide fractions including Karl Fischer moisture (2.3%) and sodium counter-ions (1.3%), closing the mass balance to 99.9%."
+    },
+    {
+      "question": "What carton dimensions and CBM apply to Tirzepatide 10mg and 15mg sterile lyophilized vials?",
+      "answer": "HZ04-LYO-02 (10mg) and HZ04-LYO-03 (15mg) each pack 200 USP Type I 5.0 clear borosilicate 3mL vials (20 trays) per 38x28x22 cm export carton at 0.023 CBM and 5.5 kg gross weight."
+    },
+    {
+      "question": "How is -25°C to -15°C temperature compliance verified during international air freight?",
+      "answer": "Frozen lots are packed in validated 12L VIP insulated shippers (HZ04-KIT-01, 96h hold with gel bricks) accompanied by NIST-calibrated single-use USB PDF thermal data loggers (HZ04-KIT-03) that generate tamper-evident arrival logs."
+    },
+    {
+      "question": "Can qualified buyers order a mixed trial air cold-chain BOM before full FCL allocation?",
+      "answer": "Yes. The BOM & RFQ workbench includes a pre-configured Trial Air Cold-Chain preset combining HZ04-API-01, lyophilized vials, 30mL BAC Water, VIP 12L shippers, and a USB thermal logger."
+    }
+  ]
+}

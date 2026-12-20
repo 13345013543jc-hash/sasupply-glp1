@@ -1,9 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://peptides.sasupply.cn/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://peptides.sasupply.cn/assets/layers/s1-scene.webp</image:loc>
+      <image:title>SASUPPLY HZ-04 cGMP Peptide API and Sterile Vials Showroom Cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://peptides.sasupply.cn/assets/layers/s2-scene.webp</image:loc>
+      <image:title>Validated -25C to -15C VIP Insulated Cold-Chain Shipper and Thermal Data Logger</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://peptides.sasupply.cn/assets/layers/s3-scene.webp</image:loc>
+      <image:title>Four White-Label GLP-1 Allocation Lines: Tirzepatide, Semaglutide, Liraglutide and 30mL USP BAC Water</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://peptides.sasupply.cn/assets/layers/s4-scene.webp</image:loc>
+      <image:title>Hangzhou FEI 3027905876 ISO Class 5 cGMP Preparative RP-HPLC Cleanroom</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://peptides.sasupply.cn/assets/layers/s5-scene.webp</image:loc>
+      <image:title>Qingdao Jiaozhou JZ-13 Export Consolidation Hub and Cold-Chain Pallets</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://peptides.sasupply.cn/assets/dialog/card-macro-vial.webp</image:loc>
+      <image:title>USP Type I 5.0 Borosilicate Lyophilized Cake and Flush Anodized Flip-Off Seal Macro</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://peptides.sasupply.cn/assets/dialog/card-coldchain.webp</image:loc>
+      <image:title>Loaded VIP Cold-Chain Shipper with Color-Coded Vials and NIST USB Thermal Logger</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://peptides.sasupply.cn/assets/dialog/real-analytical-instruments.webp</image:loc>
+      <image:title>Verified In-House Analytical QC Fleet: Agilent 1290 HPLC, Waters G3 LC-MS, Agilent 8890 GC, Thermo ICS-6000</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://peptides.sasupply.cn/assets/dialog/real-production-equipment.webp</image:loc>
+      <image:title>Verified cGMP Production Suite: SPPS Reactors, Process HPLC, Lyophilizer and 4-Glove Isolator</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://peptides.sasupply.cn/insights</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://peptides.sasupply.cn/insights/bacteriostatic-water-usp-09-benzyl-alcohol-30ml-amber-vial-guide</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://peptides.sasupply.cn/insights/fda-import-alert-66-80-green-list-glp1-api-dwpe-exemption-guide</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://peptides.sasupply.cn/insights/glp1-peptide-cgmp-manufacturing-usp-analytical-qc-audit-checklist</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://peptides.sasupply.cn/insights/semaglutide-vs-tirzepatide-vs-liraglutide-cgmp-api-sourcing-comparison</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://peptides.sasupply.cn/insights/tirzepatide-api-coa-usp-621-hplc-purity-endotoxin-specification-guide</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

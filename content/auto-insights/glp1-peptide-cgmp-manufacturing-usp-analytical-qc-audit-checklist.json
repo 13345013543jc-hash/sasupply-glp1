@@ -1,0 +1,111 @@
+{
+  "slug": "glp1-peptide-cgmp-manufacturing-usp-analytical-qc-audit-checklist",
+  "category": "cGMP Facility & QC",
+  "publishedAt": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "readTimeMinutes": 6,
+  "seoTitle": "GLP-1 cGMP Manufacturing & 6-Platform USP QC Audit Guide",
+  "metaDescription": "Technical audit checklist for 21 CFR 210/211 34-cycle SPPS, dual RP-HPLC, 4-glove sterile isolators, and 6 USP analytical QC platforms at FEI 3027905876.",
+  "headline": "GLP-1 Peptide cGMP Production & 6-Platform USP Analytical QC: Technical Audit Checklist for FEI 3027905876",
+  "keywords": [
+    "21 CFR Part 210 211 peptide cGMP",
+    "34-cycle SPPS dual RP-HPLC",
+    "4-glove aseptic sterile isolator",
+    "Agilent 1290 Infinity II Waters G3 LC-MS",
+    "Thermo ICS-6000 Mettler Toledo C30S",
+    "Hangzhou ApexTide FEI 3027905876 audit"
+  ],
+  "relatedSkus": ["HZ04-API-02", "HZ04-API-04", "HZ04-API-06", "HZ04-LYO-02"],
+  "directAnswer": "Qualifying a cGMP GLP-1 API facility requires auditing both upstream synthesis hardware and orthogonal in-house USP analytical instrumentation. Under a 21 CFR Part 210/211 PQS, Hangzhou ApexTide (FEI 3027905876, FDA VAI Closed) pairs 34-cycle SPPS reactors, dual-stage preparative RP-HPLC, 0.22um sterile filtration, stainless lyophilizers, and 4-glove aseptic isolators with six in-house USP QC platforms including Agilent 1290 HPLC, Waters G3 LC-MS, Agilent 8890 GC, Thermo ICS-6000 IC, Mettler C30S, and Merck Milliflex Oasis.",
+  "comparisonTable": {
+    "caption": "Four-Stage cGMP Production & Six-Platform USP Analytical QC Audit Matrix (FEI 3027905876)",
+    "headers": [
+      "QC & Process Stage",
+      "Commercial Production Hardware",
+      "In-House USP Analytical Platform",
+      "Verified Release Parameter"
+    ],
+    "rows": [
+      [
+        "Stage 1 · Synthesis & Purification",
+        "34-Cycle SPPS & Cleavage Reactors, Crude Dryer, Dual RP-HPLC",
+        "Grade C/D Cleanrooms (HEPA 99.995%, 20–40 ACH)",
+        "Controlled coupling, saltification & 0.22um sterile filtration"
+      ],
+      [
+        "Stage 2 · Identity & Purity",
+        "Preparative Process HPLC Purification Skid",
+        "Agilent 1290 Infinity II HPLC & Waters G3 LC-MS",
+        "99.9% HPLC (USP <621>), 4810.6 Da (USP <736>), 0.04% single, Oligomer ND"
+      ],
+      [
+        "Stage 3 · Solvent, Ion & Moisture",
+        "Crude Dryer & Stainless Pharmaceutical Lyophilizer",
+        "Agilent 8890 GC, Thermo ICS-6000 IC, Mettler Toledo C30S",
+        "Acetonitrile 145 ppm (<=410), Sodium 1.3% (<=3%), K.F. Water 2.3%, pH 7.5"
+      ],
+      [
+        "Stage 4 · Bioburden & Cold Chain",
+        "4-Glove Grade-A Aseptic Isolator & VIP Shippers",
+        "USP <85> Gel-Clot & Merck Milliflex Oasis (USP <61>/<62>)",
+        "Endotoxins <10 EU/mg, TAMC/TYMC <10 cfu/g, E. coli absent/g, -25°C to -15°C"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Floor 1 & 2 cGMP Production Suite: From 34-Cycle SPPS to 4-Glove Aseptic Isolator",
+      "paragraphs": [
+        "Commercial batch reproducibility for long-chain lipidated peptides such as Tirzepatide, Semaglutide, and Liraglutide depends on closed-loop engineering controls across every unit operation. Under its 21 CFR Part 210/211 Pharmaceutical Quality System (PQS), FEI 3027905876 executes resin swelling, deprotection, 34-cycle amino acid coupling, cleavage, crude drying, two-stage preparative RP-HPLC purification, saltification, and 0.22um sterile filtration inside Grade C/D cleanrooms equipped with HEPA 99.995% filtration delivering 20 to 40 air changes per hour.",
+        "Final freeze-drying and aseptic vial handling take place inside dedicated stainless-steel lyophilizers coupled with 4-glove aseptic isolators, producing dense, crack-free white freeze-dried cakes sealed with gray bromobutyl 2-leg stoppers and flush blank anodized flip-off caps. This physical facility underwent direct U.S. FDA inspection October 28 to November 1, 2024 and closed as VAI under 21 CFR 20.64(d)(3) on February 27, 2025."
+      ],
+      "bullets": [
+        "Two-stage preparative RP-HPLC removes closely eluting deletion sequences and covalent oligomers.",
+        "0.22um sterile filtration and 4-glove aseptic isolator containment minimize particulate and microbial risk.",
+        "Visual macro verification confirms dense lyophilized cakes and flush aluminum crimp seals prior to export boxing."
+      ]
+    },
+    {
+      "heading": "Floor 3 & 7 Analytical QC Fleet: Six Orthogonal USP Release Platforms",
+      "paragraphs": [
+        "Relying on outsourced testing laboratories slows batch disposition and weakens cGMP audit-trail traceability. Hangzhou ApexTide operates six Tier-1 compendial analytical platforms directly in-house so every commercial lot undergoes complete pharmacopeial verification before transfer to Qingdao JZ-13.",
+        "Agilent 1290 Infinity II HPLC quantifies USP <621> purity, related substances, and oligomers; Waters G3 LC-MS verifies USP <736> monoisotopic mass; Agilent 8890 GC screens USP <467> residual solvents; Thermo ICS-6000 IC measures USP <1065> sodium counter-ions; Mettler Toledo C30S determines USP <921> Karl Fischer water; and Merck Milliflex Oasis executes USP <61>/<62> microbiology alongside USP <85> Gel-Clot endotoxin release."
+      ],
+      "bullets": [
+        "Full six-instrument coverage spans chromatography, mass spectrometry, gas chromatography, ion chromatography, Karl Fischer titration, and membrane-filtration microbiology.",
+        "Demonstrated on Batch AT002-25001: 99.9% HPLC purity, 4810.6 Da mass, 145 ppm acetonitrile, 1.3% sodium, 2.3% water, and <10 EU/mg endotoxins.",
+        "Audit-ready COA data packages accompany every bulk API canister and lyophilized vial shipment."
+      ]
+    },
+    {
+      "heading": "Four-Step B2B Vendor Qualification & JZ-13 Pre-Shipment Protocol",
+      "paragraphs": [
+        "International pharmaceutical distributors and laboratory QA managers can complete remote qualification in four structured steps: reviewing the signed FDA VAI closure and IA 66-80 Green List letters, auditing the Batch AT002-25001 analytical COA against internal specifications, testing a Trial Air Cold-Chain BOM with NIST USB thermal logger verification, and scaling to 20GP or 40HQ standing allocations under 30/40/30 milestone inspection settlement.",
+        "All commercial inquiries, signed PDF requests, and AQL 2.5 pre-shipment inspection schedules are coordinated directly through SASUPPLY Co., Ltd. at Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China."
+      ],
+      "bullets": [
+        "Step 1: Request signed FDA VAI (Feb 27, 2025) and IA 66-80 Green List (Sep 5, 2025) PDFs via base@sasupply.cn.",
+        "Step 2: Cross-check Batch AT002-25001 USP <621>/<736>/<467>/<85> results with QA.",
+        "Step 3: Execute a Trial Air Cold-Chain BOM with 30/40/30 escrow and on-site AQL 2.5 inspection at Qingdao JZ-13."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What cleanroom air filtration standard governs SPPS synthesis and RP-HPLC purification at FEI 3027905876?",
+      "answer": "Synthesis, purification, saltification, and 0.22um sterile filtration operate inside Grade C/D cleanrooms equipped with HEPA 99.995% filtration maintaining 20 to 40 air changes per hour, paired with a 4-glove aseptic isolator for sterile handling."
+    },
+    {
+      "question": "Which analytical instruments verify residual acetonitrile and Karl Fischer water?",
+      "answer": "Residual acetonitrile is measured in-house on an Agilent 8890 GC per USP <467> (145 ppm on Batch AT002-25001 vs. 410 ppm limit), and moisture is measured on a Mettler Toledo C30S Karl Fischer titrator per USP <921> (2.3% vs. <=10.0% limit)."
+    },
+    {
+      "question": "What pre-shipment inspection occurs at Qingdao Jiaozhou JZ-13 before the 40% milestone?",
+      "answer": "Under 30/40/30 milestone terms, the 40% pre-shipment milestone is released only after on-site AQL 2.5 inspection, COA dossier verification, and export carton checks at SASUPPLY's 1,600 m2 JZ-13 consolidation hub."
+    },
+    {
+      "question": "How can our quality team schedule a technical dossier review with SASUPPLY?",
+      "answer": "Contact Sales Director Wade Zuo on WhatsApp (+86 15376737107) or email wade@sasupply.cn (compliance backup: base@sasupply.cn) with corporate credentials to receive the signed FDA PDFs and COA packet."
+    }
+  ]
+}

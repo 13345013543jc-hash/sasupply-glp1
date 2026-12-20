@@ -1,0 +1,53 @@
+name: Daily SEO & GEO Content Pipeline (HZ-04)
+
+on:
+  schedule:
+    - cron: '35 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-daily-guide:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate and quality-audit daily HZ-04 B2B guide
+        id: generate
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://peptides.sasupply.cn' }}
+        run: node scripts/daily-seo-geo.mjs
+
+      - name: Rebuild static /insights, sitemap.xml, robots.txt, llms.txt & llms-full.txt
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://peptides.sasupply.cn' }}
+        run: node scripts/build-seo-geo.mjs
+
+      - name: Commit and push whitelisted SEO/GEO outputs (V2 portal protected)
+        run: |
+          git config user.name "sasupply-seo-bot"
+          git config user.email "base@sasupply.cn"
+          git add content/ insights/ sitemap.xml llms.txt llms-full.txt robots.txt a7f3c91d4e8b2065d1c48a9f3e7b5208.txt
+          if git diff --cached --quiet; then
+            echo "No SEO/GEO changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(seo-geo): publish daily HZ-04 guide (${{ steps.generate.outputs.new_slug }})"
+          git push origin main
+
+      - name: Verify live Vercel deployment and ping IndexNow
+        if: steps.generate.outputs.new_slug != ''
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://peptides.sasupply.cn' }}
+          NEW_SLUG: ${{ steps.generate.outputs.new_slug }}
+          POLL_TIMEOUT_SECONDS: '180'
+        run: node scripts/ping-indexnow.mjs

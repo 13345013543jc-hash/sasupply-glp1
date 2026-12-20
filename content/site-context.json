@@ -1,0 +1,141 @@
+{
+  "siteUrl": "https://peptides.sasupply.cn",
+  "portalCode": "HZ-04",
+  "brandName": "SA SUPPLY® × apextide®",
+  "badgeName": "SASUPPLY · HZ-04",
+  "parentBrand": "SASUPPLY",
+  "parentSiteUrl": "https://www.sasupply.cn",
+  "parentOrgId": "https://www.sasupply.cn/#organization",
+  "legalEntityEn": "SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd.",
+  "legalEntityShort": "Sasupply Co., Ltd.",
+  "headquarters": "Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China",
+  "consolidationHub": "Qingdao Jiaozhou JZ-13 1,600 m2 self-operated export consolidation warehouse (~35 minutes from Qingdao Qianwan Port)",
+  "settlementTerms": "30/40/30 Milestone Inspection Settlement: 30% deposit locks raw amino acid resin allocation and batch scheduling; 40% pre-shipment released only after on-site AQL 2.5 inspection, COA dossier review, and carton verification; 30% balance against container loading video and Bill of Lading / Air Waybill.",
+  "ga4Id": "G-E3W0KF3RV5",
+  "bingMsValidate": "ED25BCA72E66BF6D3EEA49B673D0850A",
+  "indexNowKey": "a7f3c91d4e8b2065d1c48a9f3e7b5208",
+  "ogImage": "/assets/layers/s3-scene.webp",
+  "contacts": {
+    "salesDirector": "Wade Zuo",
+    "whatsappDisplay": "+86 15376737107",
+    "whatsappUrl": "https://wa.me/8615376737107",
+    "emailSales": "wade@sasupply.cn",
+    "emailCompliance": "base@sasupply.cn"
+  },
+  "scopeStatement": "Strictly compliant B2B pharmaceutical export, licensed formulation/compounding supply, and laboratory reference consignees only. No consumer or patient medical claims, no clinical dosing advice, and no fabricated pricing.",
+  "regulatoryDisclosure": "FDA VAI closure and IA 66-80 Green List placement are not FDA endorsement or certification of a facility. Qualified B2B QA teams may request signed PDF copies of both FDA letters and Batch AT002-25001 COA with company credentials.",
+  "manufacturer": {
+    "nameEn": "Hangzhou ApexTide Biomedical Technology Co., Ltd.",
+    "usAgent": "Ambersight, LLC",
+    "fdaFei": "3027905876",
+    "qualitySystem": "21 CFR Part 210/211 PQS; 34-cycle SPPS, dual-stage preparative RP-HPLC, 0.22um sterile filtration, and isolator lyophilization inside Grade C/D cleanrooms (HEPA 99.995%, 20 to 40 air changes/hr)",
+    "credentials": {
+      "fdaInspection": {
+        "dates": "Oct 28 to Nov 1, 2024",
+        "classificationLetterDate": "Feb 27, 2025",
+        "classification": "VAI Closed",
+        "closureAuthority": "21 CFR 20.64(d)(3)",
+        "office": "CDER Division of Drug Quality II",
+        "deliverable": "Establishment Inspection Report (EIR) enclosed"
+      },
+      "fdaGreenList": {
+        "letterDate": "Sep 5, 2025",
+        "importAlert": "FDA Import Alert 66-80",
+        "status": "Green List — exempt from IA 66-80 DWPE upon compliant U.S. customs entry",
+        "office": "CDER Office of Manufacturing Quality"
+      }
+    },
+    "productionSystems": [
+      "SPPS Synthesis Reactors (34-cycle solid-phase peptide synthesis)",
+      "Cleavage Reactors",
+      "Crude Dryer",
+      "Dual-Stage Preparative Process RP-HPLC",
+      "Stainless Pharmaceutical Lyophilizer",
+      "4-Glove Grade-A Aseptic Sterile Isolator"
+    ],
+    "analyticalQcPlatforms": [
+      "Agilent 1290 Infinity II HPLC (USP <621>)",
+      "Waters G3 LC-MS (USP <736>)",
+      "Agilent 8890 GC (USP <467>)",
+      "Thermo ICS-6000 Ion Chromatography (USP <1065>)",
+      "Mettler Toledo C30S Karl Fischer Titrator (USP <921>)",
+      "Merck Milliflex Oasis Microbiological Testing System (USP <61>/<62>)"
+    ]
+  },
+  "verifiedBatch": {
+    "product": "Tirzepatide",
+    "cas": "2023788-19-2",
+    "batchNo": "AT002-25001",
+    "storage": "-25°C to -15°C",
+    "hplcPurity": "99.9% (USP <621>, NLT 99.0%)",
+    "monoisotopicMass": "4810.6 Da (Waters G3 LC-MS, USP <736>)",
+    "maxSingleImpurity": "0.04% (USP <621>, NMT 0.5%)",
+    "totalImpurities": "0.08% (USP <621>, NMT 1.5%)",
+    "oligomer": "Not detected (<0.04% LOD)",
+    "peptideContent": "96.3%",
+    "residualAcetonitrile": "145 ppm (Agilent 8890 GC, USP <467>, limit 410 ppm)",
+    "sodium": "1.3% (Thermo ICS-6000 IC, USP <1065>, limit 3.0%)",
+    "water": "2.3% (Mettler Toledo C30S Karl Fischer, USP <921>, limit <=10.0%)",
+    "ph": "7.5 (USP <791>)",
+    "bacterialEndotoxins": "<10 EU/mg (USP <85> Gel-Clot)",
+    "microbiology": "TAMC/TYMC <10 cfu/g (USP <61>); E. coli absent per gram (USP <62>)"
+  },
+  "allocationLines": [
+    {
+      "category": "Bulk API",
+      "skuCount": 6,
+      "skus": [
+        "HZ04-API-01: Tirzepatide Bulk cGMP API 10g Amber Bottle (CAS 2023788-19-2, 10 bottles/ctn, 34x26x24cm, 0.021 CBM, 4.8 kg)",
+        "HZ04-API-02: Tirzepatide Bulk cGMP API 100g Cryo Canister (Batch AT002 Spec, 4 canisters/ctn, 42x34x32cm, 0.046 CBM, 9.2 kg)",
+        "HZ04-API-03: Semaglutide Bulk cGMP API 10g Amber Bottle (CAS 910463-68-2, 10 bottles/ctn, 34x26x24cm, 0.021 CBM, 4.8 kg)",
+        "HZ04-API-04: Semaglutide Bulk cGMP API 100g Cryo Canister (FEI 3027905876, 4 canisters/ctn, 42x34x32cm, 0.046 CBM, 9.2 kg)",
+        "HZ04-API-05: Liraglutide Bulk cGMP API 10g Amber Bottle (CAS 204656-20-2, 10 bottles/ctn, 34x26x24cm, 0.021 CBM, 4.8 kg)",
+        "HZ04-API-06: Liraglutide Bulk cGMP API 250g Stainless Cryo Vessel (2 vessels/ctn, 44x36x34cm, 0.054 CBM, 11.4 kg)"
+      ]
+    },
+    {
+      "category": "Lyophilized Vials",
+      "skuCount": 8,
+      "skus": [
+        "HZ04-LYO-01: Tirzepatide 5mg Sterile Lyophilized 3mL Vial (Sapphire Cap, 200 vials/ctn, 38x28x22cm, 0.023 CBM, 5.4 kg)",
+        "HZ04-LYO-02: Tirzepatide 10mg Sterile Lyophilized 3mL Vial (Sapphire Cap, 200 vials/ctn, 38x28x22cm, 0.023 CBM, 5.5 kg)",
+        "HZ04-LYO-03: Tirzepatide 15mg Sterile Lyophilized 3mL Vial (Sapphire Cap, 200 vials/ctn, 38x28x22cm, 0.023 CBM, 5.5 kg)",
+        "HZ04-LYO-04: Tirzepatide 30mg Sterile Lyophilized 10R Vial (Champagne Cap, 160 vials/ctn, 42x32x24cm, 0.032 CBM, 7.2 kg)",
+        "HZ04-LYO-05: Semaglutide 5mg Sterile Lyophilized 3mL Vial (Emerald Cap, 200 vials/ctn, 38x28x22cm, 0.023 CBM, 5.4 kg)",
+        "HZ04-LYO-06: Semaglutide 10mg Sterile Lyophilized 3mL Vial (Emerald Cap, 200 vials/ctn, 38x28x22cm, 0.023 CBM, 5.5 kg)",
+        "HZ04-LYO-07: Liraglutide 10mg Sterile Lyophilized 3mL Vial (Silver Cap, 200 vials/ctn, 38x28x22cm, 0.023 CBM, 5.5 kg)",
+        "HZ04-LYO-08: Liraglutide 30mg Sterile Lyophilized 10R Vial (Silver Cap, 160 vials/ctn, 42x32x24cm, 0.032 CBM, 7.2 kg)"
+      ]
+    },
+    {
+      "category": "BAC Water",
+      "skuCount": 5,
+      "skus": [
+        "HZ04-BAC-01: 30mL USP 0.9% Bacteriostatic Water (30R Clear Type I Vial, 100 vials/ctn, 40x32x24cm, 0.031 CBM, 7.6 kg)",
+        "HZ04-BAC-02: 30mL USP 0.9% Bacteriostatic Water (25-Vial Inner Shrink, 150 vials/ctn, 46x34x26cm, 0.041 CBM, 11.2 kg)",
+        "HZ04-BAC-03: 10mL USP 0.9% Bacteriostatic Water (10R Clear Type I Vial, 240 vials/ctn, 38x30x22cm, 0.025 CBM, 6.4 kg)",
+        "HZ04-BAC-04: 30mL Sterile Water for Injection (Preservative-Free Type I, 100 vials/ctn, 40x32x24cm, 0.031 CBM, 7.6 kg)",
+        "HZ04-BAC-05: 30mL BAC Water Export Pallet Pack (5-Ply Kraft Double Wall, 200 vials/ctn, 50x38x28cm, 0.053 CBM, 14.8 kg)"
+      ]
+    },
+    {
+      "category": "Cold-Chain Kits",
+      "skuCount": 5,
+      "skus": [
+        "HZ04-KIT-01: VIP -25°C to -15°C 12L Validated Shipper (96h Hold + Gel Bricks, 4 shippers/ctn, 58x44x42cm, 0.107 CBM, 13.6 kg)",
+        "HZ04-KIT-02: VIP 2°C to 8°C 18L Validated Shipper (120h Hold + PCM Packs, 2 shippers/ctn, 60x46x48cm, 0.132 CBM, 16.4 kg)",
+        "HZ04-KIT-03: Single-Use USB PDF Cold-Chain Thermal Data Logger (NIST Cal., 100 loggers/ctn, 36x28x20cm, 0.020 CBM, 4.2 kg)",
+        "HZ04-KIT-04: 10-Vial EVA Protective Foam Tray + White Rigid Presentation Box (120 boxes/ctn, 48x36x34cm, 0.059 CBM, 9.8 kg)",
+        "HZ04-KIT-05: 20mm & 13mm Blank Anodized Flip-Off Cap Color Swatch Kit (4 Colors, 40 swatch sets/ctn, 34x26x22cm, 0.019 CBM, 3.6 kg)"
+      ]
+    }
+  ],
+  "antiHallucinationRules": [
+    "Never invent FDA DMF numbers, certificate numbers, or batch numbers not listed in this context.",
+    "Never imply FDA endorsement or certification; include accurate compliance framing for VAI Closed and IA 66-80 Green List.",
+    "Never publish fixed USD unit prices or fake customer reviews.",
+    "Never provide patient medical claims, weight-loss efficacy promises, or human clinical dosing advice.",
+    "Always frame content strictly for compliant B2B pharmaceutical export, licensed formulation/compounding supply, and analytical laboratory consignees.",
+    "Never place bare domain strings in visible prose paragraphs (official email addresses wade@sasupply.cn and base@sasupply.cn are permitted)."
+  ]
+}

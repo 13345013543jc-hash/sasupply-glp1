@@ -1,0 +1,65 @@
+{
+  "updatedAt": "2026-12-20",
+  "topics": [
+    {
+      "slug": "fda-import-alert-66-80-green-list-glp1-api-dwpe-exemption-guide",
+      "seoTitle": "FDA Import Alert 66-80 Green List GLP-1 API Import Guide",
+      "category": "U.S. FDA Compliance",
+      "publishedAt": "2026-12-20",
+      "keywords": [
+        "FDA Import Alert 66-80 Green List",
+        "FEI 3027905876",
+        "GLP-1 API DWPE exemption",
+        "21 CFR 20.64(d)(3)"
+      ]
+    },
+    {
+      "slug": "tirzepatide-api-coa-usp-621-hplc-purity-endotoxin-specification-guide",
+      "seoTitle": "Tirzepatide Batch AT002-25001 COA: 99.9% HPLC & USP Specs",
+      "category": "USP Analytical COA",
+      "publishedAt": "2026-12-20",
+      "keywords": [
+        "Tirzepatide Batch AT002-25001 COA",
+        "CAS 2023788-19-2",
+        "USP <621> 99.9% HPLC",
+        "4810.6 Da Waters G3 LC-MS"
+      ]
+    },
+    {
+      "slug": "semaglutide-vs-tirzepatide-vs-liraglutide-cgmp-api-sourcing-comparison",
+      "seoTitle": "HZ-04 24-SKU GLP-1 Sourcing: Bulk API vs Lyophilized Vials",
+      "category": "24-SKU Allocation",
+      "publishedAt": "2026-12-20",
+      "keywords": [
+        "HZ-04 24 SKU matrix",
+        "CAS 910463-68-2",
+        "CAS 204656-20-2",
+        "Bulk API vs Lyophilized Vials"
+      ]
+    },
+    {
+      "slug": "bacteriostatic-water-usp-09-benzyl-alcohol-30ml-amber-vial-guide",
+      "seoTitle": "30mL USP 0.9% Bacteriostatic Water & VIP Cold-Chain Guide",
+      "category": "Diluent & Cold Chain",
+      "publishedAt": "2026-12-20",
+      "keywords": [
+        "30mL USP 0.9% Bacteriostatic Water",
+        "VIP -25C to -15C 96h shipper",
+        "VIP 2C to 8C 120h PCM shipper",
+        "NIST USB PDF thermal data logger"
+      ]
+    },
+    {
+      "slug": "glp1-peptide-cgmp-manufacturing-usp-analytical-qc-audit-checklist",
+      "seoTitle": "GLP-1 cGMP Manufacturing & 6-Platform USP QC Audit Guide",
+      "category": "cGMP Facility & QC",
+      "publishedAt": "2026-12-20",
+      "keywords": [
+        "21 CFR Part 210 211 PQS",
+        "34-cycle SPPS dual RP-HPLC",
+        "Agilent 1290 Infinity II HPLC",
+        "4-glove aseptic isolator"
+      ]
+    }
+  ]
+}

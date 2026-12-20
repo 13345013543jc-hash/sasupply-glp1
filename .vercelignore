@@ -1,0 +1,10 @@
+.git
+.gitignore
+.github
+.env
+.env.*
+.vercel
+node_modules
+content
+scripts
+README.md

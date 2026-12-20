@@ -1,0 +1,117 @@
+{
+  "slug": "semaglutide-vs-tirzepatide-vs-liraglutide-cgmp-api-sourcing-comparison",
+  "category": "24-SKU Allocation",
+  "publishedAt": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "readTimeMinutes": 6,
+  "seoTitle": "HZ-04 24-SKU GLP-1 Sourcing: Bulk API vs Lyophilized Vials",
+  "metaDescription": "Compare Tirzepatide, Semaglutide, and Liraglutide across SASUPPLY HZ-04's 24 export carton SKUs: bulk cryo canisters, cap-coded vials, CBM, and BOM presets.",
+  "headline": "HZ-04 24-SKU GLP-1 Sourcing Comparison: Tirzepatide, Semaglutide & Liraglutide Bulk API vs. Lyophilized Vials",
+  "keywords": [
+    "Semaglutide vs Tirzepatide vs Liraglutide B2B",
+    "HZ04-API HZ04-LYO 24 SKU matrix",
+    "CAS 910463-68-2 Semaglutide bulk API",
+    "CAS 204656-20-2 Liraglutide cryo vessel",
+    "Sapphire Emerald Silver flip-off cap coding",
+    "20GP 40HQ peptide export BOM"
+  ],
+  "relatedSkus": ["HZ04-API-01", "HZ04-API-03", "HZ04-API-05", "HZ04-LYO-02", "HZ04-LYO-05", "HZ04-LYO-07"],
+  "directAnswer": "SASUPPLY HZ-04 standardizes Tirzepatide (CAS 2023788-19-2), Semaglutide (CAS 910463-68-2), and Liraglutide (CAS 204656-20-2) from FDA IA 66-80 Green-Listed FEI 3027905876 into 24 export carton SKUs. Buyers combine 6 Bulk cGMP API SKUs (10g–250g), 8 cap-coded USP Type I 5.0 sterile lyophilized vial SKUs (3mL/10R), 5 BAC Water SKUs, and 5 validated VIP cold-chain kit SKUs via Qingdao JZ-13.",
+  "comparisonTable": {
+    "caption": "HZ-04 Multi-Molecule Procurement Matrix Across Bulk cGMP API & Sterile Lyophilized Vial SKUs (FEI 3027905876)",
+    "headers": [
+      "Procurement Dimension",
+      "Tirzepatide (CAS 2023788-19-2)",
+      "Semaglutide (CAS 910463-68-2)",
+      "Liraglutide (CAS 204656-20-2)"
+    ],
+    "rows": [
+      [
+        "Bulk API Carton SKUs",
+        "HZ04-API-01 (10g Amber) · HZ04-API-02 (100g Cryo)",
+        "HZ04-API-03 (10g Amber) · HZ04-API-04 (100g Cryo)",
+        "HZ04-API-05 (10g Amber) · HZ04-API-06 (250g Stainless)"
+      ],
+      [
+        "Lyophilized Vial SKUs",
+        "HZ04-LYO-01..04 (5/10/15mg 3mL & 30mg 10R)",
+        "HZ04-LYO-05/06 (5mg & 10mg 3mL)",
+        "HZ04-LYO-07/08 (10mg 3mL & 30mg 10R)"
+      ],
+      [
+        "Blank Anodized Cap Coding",
+        "Sapphire (3mL) / Champagne (10R 30mg)",
+        "Emerald-Teal (3mL)",
+        "Brushed Silver (3mL & 10R)"
+      ],
+      [
+        "Carton Pack & Volume",
+        "200 vials (0.023 CBM) or 160 vials (0.032 CBM)",
+        "200 vials/ctn · 38x28x22 cm · 0.023 CBM",
+        "200 vials (0.023 CBM) or 160 vials (0.032 CBM)"
+      ],
+      [
+        "Compendial Quality Baseline",
+        "99.9% HPLC (AT002-25001) · <10 EU/mg",
+        ">=99.0% USP <621> · <10 EU/mg · TAMC/TYMC <10 cfu/g",
+        "SPPS + Dual RP-HPLC · ACN <=410 ppm · Water <=10%"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Choosing Between Bulk cGMP API Canisters (HZ04-API) and Sterile Lyophilized Vials (HZ04-LYO)",
+      "paragraphs": [
+        "Downstream formulation plants and licensed compounding pharmacies generally procure Bulk cGMP API powder in 10g amber borosilicate bottles (0.021 CBM, 4.8 kg/ctn), 100g cryo canisters (0.046 CBM, 9.2 kg/ctn), or 250g stainless cryo vessels (HZ04-API-06, 0.054 CBM, 11.4 kg/ctn) to feed internal aseptic filling lines.",
+        "Distribution networks and analytical reference laboratories frequently select pre-lyophilized USP Type I 5.0 clear borosilicate vials sealed with gray bromobutyl 2-leg freeze-dry stoppers and flush blank anodized flip-off caps. Standardizing both channels under FEI 3027905876 allows QA teams to qualify a single FDA VAI-closed, IA 66-80 Green-Listed manufacturing source across all three molecules."
+      ],
+      "bullets": [
+        "3mL vial cartons pack 200 vials (20 trays) at 0.023 CBM and 5.4–5.5 kg gross weight.",
+        "10R 30mg vial cartons (HZ04-LYO-04 Tirzepatide & HZ04-LYO-08 Liraglutide) pack 160 vials (16 trays) at 0.032 CBM and 7.2 kg gross weight.",
+        "Optional HZ04-KIT-04 provides 10-vial EVA protective foam trays with white rigid presentation boxes (120 boxes/ctn, 0.059 CBM)."
+      ]
+    },
+    {
+      "heading": "Blank Anodized Cap Color-Coding & Swatch Qualification (HZ04-KIT-05)",
+      "paragraphs": [
+        "Because white freeze-dried cakes inside clear Type I borosilicate glass appear visually identical, physical color differentiation on blank anodized aluminum flip-off caps reduces pick-pack and receiving errors across multi-SKU cold rooms. SASUPPLY HZ-04 assigns four distinct blank cap finishes across the lineup.",
+        "Tirzepatide 3mL vials use Sapphire Blue caps (5mg/10mg/15mg) and Champagne Gold caps for 10R 30mg vials; Semaglutide uses Emerald-Teal caps; and Liraglutide uses Brushed Silver caps. Buyers establishing private-label receiving SOPs can order HZ04-KIT-05 (20mm & 13mm 4-color blank anodized flip-off cap swatch kit, 40 sets/ctn) during pre-production approval."
+      ],
+      "bullets": [
+        "Sapphire Cap = Tirzepatide 5mg / 10mg / 15mg (3mL); Champagne Cap = Tirzepatide 30mg (10R).",
+        "Emerald Cap = Semaglutide 5mg / 10mg (3mL); Silver Cap = Liraglutide 10mg (3mL) / 30mg (10R).",
+        "Flush blank aluminum seals support clean client relabeling and tamper-evident inspection."
+      ]
+    },
+    {
+      "heading": "BOM Volume Planning: Trial Air Cold-Chain vs. 20GP Reefer & 40HQ Consolidation",
+      "paragraphs": [
+        "Every SKU in the 24-item HZ-04 ledger publishes exact master carton dimensions, cubic meters (CBM), and gross weight (kg) so logistics managers can calculate air-freight chargeable weight or 20GP (28.0 CBM reference) and 40HQ container utilization before issuing a Purchase Order.",
+        "Consolidation takes place at SASUPPLY's 1,600 m2 Qingdao Jiaozhou JZ-13 warehouse (~35 minutes from Qianwan Port) under 30/40/30 milestone settlement, combining API lots, sterile vials, separately distributed 30mL USP 0.9% Bacteriostatic Water, and VIP cold-chain shippers under video-monitored loading."
+      ],
+      "bullets": [
+        "Trial Air Cold-Chain preset: 1 ctn HZ04-API-01, 3 ctns HZ04-LYO-02, 2 ctns HZ04-LYO-05, 4 ctns HZ04-BAC-01, 2 ctns HZ04-KIT-01, and 1 ctn HZ04-KIT-03.",
+        "20GP Reefer / FCL and 40HQ Consolidated presets are pre-loaded in the BOM & RFQ workbench for instant plain-text English RFQ generation.",
+        "Direct export desk: Wade Zuo via WhatsApp (+86 15376737107) or wade@sasupply.cn."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can we mix Bulk API canisters, sterile lyophilized vials, BAC Water, and VIP shippers in one BOM?",
+      "answer": "Yes. All 24 HZ-04 SKUs can be mixed freely in the BOM & RFQ workbench and consolidated through our Qingdao Jiaozhou JZ-13 hub with synchronized documentation and AQL 2.5 pre-shipment verification."
+    },
+    {
+      "question": "What vial glass and stopper specifications are used across HZ04-LYO-01 through HZ04-LYO-08?",
+      "answer": "All eight lyophilized vial SKUs use USP Type I 5.0 clear borosilicate 3mL or 10R glass vials paired with gray bromobutyl 2-leg freeze-dry stoppers and color-coded blank anodized flip-off crimp seals."
+    },
+    {
+      "question": "Which bulk API container sizes are available for Tirzepatide, Semaglutide, and Liraglutide?",
+      "answer": "All three molecules are offered in 10g amber glass bottles (10 bottles/ctn); Tirzepatide and Semaglutide also offer 100g cryo canisters (4 canisters/ctn), and Liraglutide offers 250g stainless cryo vessels (2 vessels/ctn)."
+    },
+    {
+      "question": "Are these products available for direct-to-consumer retail orders?",
+      "answer": "No. SASUPPLY Co., Ltd. supplies strictly to qualified B2B pharmaceutical distributors, licensed formulation/compounding facilities, and analytical laboratory consignees."
+    }
+  ]
+}
